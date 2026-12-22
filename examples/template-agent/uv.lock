@@ -1058,7 +1058,7 @@ wheels = [
 
 [[package]]
 name = "langgraph-cli"
-version = "0.4.42"
+version = "0.4.44"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -1067,9 +1067,9 @@ dependencies = [
     { name = "pathspec" },
     { name = "python-dotenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/df/72/98e9c5bbaa67ee20ab5f9d9b20b2560b7c5d3dad20c250cc6b443b7f7c0c/langgraph_cli-0.4.42.tar.gz", hash = "sha256:a985378e8a508825a272f899b5d6f34f3bade05324068be85011bb46af0e7dfe", size = 1112806, upload-time = "2026-11-06T03:04:01.905Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/45/5978998423533f4c21a6e4f835f790d88761d5e46176df7209ab09004055/langgraph_cli-0.4.44.tar.gz", hash = "sha256:79b9708da0d0b2c64efc3f434720db67a844b9788fa6b02faf508232f3d8f644", size = 1124586, upload-time = "2026-11-25T20:52:21.661Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/66/5633928d6396a99b88ae0d697a8c4cea9875f14ee2a49c13ee20cf114cfa/langgraph_cli-0.4.42-py3-none-any.whl", hash = "sha256:bb52731170aabc5f388a097cffce45ea21048133ba07caed4c99d27729bc268c", size = 97917, upload-time = "2026-11-06T03:03:59.939Z" },
+    { url = "https://files.pythonhosted.org/packages/15/80/cc087f1db946d9543e2bbce2aae855f1e396a7adde6c14332d4c95d8bcd4/langgraph_cli-0.4.44-py3-none-any.whl", hash = "sha256:7ca28bc04666b57db2dc13bfcec23da589391a04b7344bc5f14a73738d9f00d3", size = 101380, upload-time = "2026-11-25T20:52:20.687Z" },
 ]
 
 [package.optional-dependencies]
@@ -1203,7 +1203,7 @@ requires-dist = [
     { name = "langchain-google-genai", specifier = ">=4.4.2" },
     { name = "langchain-openai", specifier = ">=1.7.3" },
     { name = "langgraph", specifier = ">=1.2.19" },
-    { name = "langgraph-cli", extras = ["inmem"], specifier = ">=0.4.42" },
+    { name = "langgraph-cli", extras = ["inmem"], specifier = ">=0.4.44" },
     { name = "langgraph-sdk", specifier = ">=0.4.5" },
 ]
 
